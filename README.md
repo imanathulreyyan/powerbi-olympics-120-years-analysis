@@ -7,7 +7,7 @@
 
 A **Power BI** project that explores every modern Olympic Games from **Athens 1896 to Rio 2016** and answers one question: **which countries, sports and athletes have dominated, and how has the Games changed?** The dashboard covers 135,571 athletes, 209 countries, 66 sports and 18,905 medals.
 
-![Dashboard](powerbi/Olympics_120_Years_Dashboard.png)
+![Dashboard](Olympics_120_Years_Dashboard.png)
 
 ---
 
@@ -87,7 +87,7 @@ Cleaning was done in **Power Query**, and the rest in the Power BI data model.
 
 ## 📉 The Dashboard
 
-Files: [`powerbi/Olympics_120_Years.pbix`](powerbi/Olympics_120_Years.pbix), [`powerbi/Olympics_120_Years_Dashboard.pdf`](powerbi/Olympics_120_Years_Dashboard.pdf) and [`powerbi/Olympics_120_Years_Dashboard.png`](powerbi/Olympics_120_Years_Dashboard.png)
+Files: [`Olympics_120_Years.pbix`](Olympics_120_Years.pbix), [`Olympics_120_Years_Dashboard.pdf`](Olympics_120_Years_Dashboard.pdf) and [`Olympics_120_Years_Dashboard.png`](Olympics_120_Years_Dashboard.png)
 
 | Section | What it shows |
 |---|---|
@@ -140,10 +140,9 @@ Two lessons from the build:
 ```
 powerbi-olympics-120-years-analysis/
 ├── README.md
-└── powerbi/
-    ├── Olympics_120_Years.pbix
-    ├── Olympics_120_Years_Dashboard.pdf
-    └── Olympics_120_Years_Dashboard.png
+├── Olympics_120_Years.pbix
+├── Olympics_120_Years_Dashboard.pdf
+└── Olympics_120_Years_Dashboard.png
 ```
 
 ## ▶️ How to Reproduce
